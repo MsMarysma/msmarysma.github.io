@@ -34,6 +34,22 @@
       applyTheme(root.getAttribute('data-theme') === 'dark' ? 'light' : 'dark');
     });
 
+    // فلترة التطبيقات في المتجر
+    var chips = document.querySelectorAll('.chip');
+    if (chips.length) {
+      var cards = document.querySelectorAll('.card.app[data-status]');
+      chips.forEach(function (c) {
+        c.addEventListener('click', function () {
+          chips.forEach(function (x) { x.classList.remove('on'); });
+          c.classList.add('on');
+          var f = c.getAttribute('data-filter');
+          cards.forEach(function (card) {
+            card.hidden = !(f === 'all' || card.getAttribute('data-status') === f);
+          });
+        });
+      });
+    }
+
     var y = document.getElementById('year');
     if (y) y.textContent = new Date().getFullYear();
   });
