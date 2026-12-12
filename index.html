@@ -3,12 +3,15 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-   <meta name="google-site-verification" content="Q6iHC1U15YbT5ywhG_AQjxlZCGWZZ1fkaNXvmuv0gXQ" />
-  <title>Ms.Marysma | تطبيقاتي – My Apps</title>
-  <meta name="description" content="Official page of Ms.Marysma apps on Google Play. الصفحة الرسمية لتطبيقات Ms.Marysma على متجر Google Play.">
+  <title>Ms.Marysma Store | متجر تطبيقات Ms.Marysma</title>
+  <meta name="description" content="Ms.Marysma Store: official page for Ms.Marysma apps. المتجر الرسمي لتطبيقات Ms.Marysma على أندرويد وويندوز.">
   <link rel="icon" type="image/png" href="favicon.png">
   <link rel="stylesheet" href="style.css">
   <script src="script.js"></script>
+  <meta name="google-site-verification" content="Q6iHC1U15YbT5ywhG_AQjxlZCGWZZ1fkaNXvmuv0gXQ" />
+  <meta property="og:title" content="Ms.Marysma Store">
+  <meta property="og:description" content="Android and Windows apps by Ms.Marysma">
+  <meta property="og:image" content="https://msmarysma.github.io/logo.png">
 </head>
 <body>
 
@@ -16,7 +19,8 @@
   <div class="container nav">
     <a class="logo" href="index.html"><i>M</i> Ms.Marysma</a>
     <nav class="links">
-      <a class="active" href="index.html"><span class="ar">الرئيسية</span><span class="en">Home</span></a>
+      <a href="index.html"><span class="ar">الرئيسية</span><span class="en">Home</span></a>
+      <a href="index.html#apps"><span class="ar">التطبيقات</span><span class="en">Apps</span></a>
       <a href="about.html"><span class="ar">من نحن</span><span class="en">About Us</span></a>
       <a href="privacy.html"><span class="ar">سياسة الخصوصية</span><span class="en">Privacy Policy</span></a>
     </nav>
@@ -27,75 +31,92 @@
   </div>
 </header>
 
-<main class="container">
+<main class="container wide">
 
   <div class="hero">
     <div class="hero-logo"><img src="logo.png" alt="Ms.Marysma logo" width="190" height="190"></div>
-    <span class="badge"><span class="ar">مطوّرة تطبيقات أندرويد</span><span class="en">Android App Developer</span></span>
+    <span class="badge"><span class="ar">مطوّرة تطبيقات أندرويد وويندوز</span><span class="en">Android &amp; Windows App Developer</span></span>
     <h1>
-      <span class="ar">مرحباً بكم في صفحة <span class="grad">تطبيقاتي</span></span>
-      <span class="en">Welcome to <span class="grad">My Apps</span> Page</span>
+      <span class="ar">مرحباً بكم في <span class="grad">متجر Ms.Marysma</span></span>
+      <span class="en">Welcome to the <span class="grad">Ms.Marysma Store</span></span>
     </h1>
     <p>
-      <span class="ar">أنا المبرمجة <b>Ms.Marysma</b>، وهنا تجدون الروابط الرسمية وصفحات الدعم وسياسات الخصوصية الخاصة بتطبيقاتي المنشورة على متجر Google Play.</span>
-      <span class="en">I'm <b>Ms.Marysma</b>. Here you'll find the official links, support pages and privacy policies for my apps published on Google Play.</span>
+      <span class="ar">هنا تجدون تطبيقاتي الرسمية، وروابطها على Google Play، وصفحات الدعم وسياسات الخصوصية الخاصة بكل تطبيق.</span>
+      <span class="en">Here you'll find my official apps, their Google Play links, support pages and a dedicated privacy policy for each app.</span>
     </p>
     <div class="actions">
-      <a class="btn" href="privacy.html"><span class="ar">سياسة الخصوصية</span><span class="en">Privacy Policy</span></a>
+      <a class="btn" href="#apps"><span class="ar">تصفّح التطبيقات</span><span class="en">Browse apps</span></a>
       <a class="btn ghost" href="about.html"><span class="ar">من نحن</span><span class="en">About Us</span></a>
     </div>
   </div>
 
-  <section>
-    <h2 class="title"><span class="ar">تطبيقاتي</span><span class="en">My Apps</span></h2>
-    <p class="sub"><span class="ar">تطبيقات مجانية، تعمل بدون حساب وبخصوصية كاملة.</span><span class="en">Free apps that work without an account and respect your privacy.</span></p>
+  <section id="apps">
+    <h2 class="title"><span class="ar">التطبيقات</span><span class="en">Apps</span></h2>
+    <p class="sub"><span class="ar">تطبيقات تعمل على جهازك وتحترم خصوصيتك.</span><span class="en">Apps that work on your device and respect your privacy.</span></p>
+
+    <!-- التطبيق المميز -->
+    <div class="featured">
+      <img class="big-ico" src="apps/jabir-icon.png" alt="Jabir Rx" width="120" height="120">
+      <div>
+        <div class="pills"><span class="pill new"><span class="ar">جديد</span><span class="en">New</span></span><span class="pill soon"><span class="ar">قريباً على Google Play</span><span class="en">Coming soon to Google Play</span></span><span class="pill">Android • Windows</span></div>
+        <h3>Jabir Rx — <span class="ar">جابر لإدارة الصيدلية</span><span class="en">Pharmacy Management</span></h3>
+        <p><span class="ar">كاشير ومخزون وصلاحيات ومشتريات وتقارير، يعمل دون إنترنت ببياناتك على جهازك فقط.</span><span class="en">Point of sale, stock, expiry tracking, purchases and reports. Works offline with your data staying on your device.</span></p>
+        <div class="actions" style="justify-content:flex-start">
+          <a class="btn small" href="apps/jabir.html"><span class="ar">تفاصيل التطبيق</span><span class="en">App details</span></a>
+          <a class="btn small ghost" href="docs/jabir.html"><span class="ar">سياسة الخصوصية</span><span class="en">Privacy Policy</span></a>
+        </div>
+      </div>
+    </div>
+
+    <div class="chips" role="group" aria-label="Filter">
+      <button class="chip on" type="button" data-filter="all"><span class="ar">الكل</span><span class="en">All</span></button>
+      <button class="chip" type="button" data-filter="live"><span class="ar">متاح الآن</span><span class="en">Available</span></button>
+      <button class="chip" type="button" data-filter="soon"><span class="ar">قريباً</span><span class="en">Coming soon</span></button>
+    </div>
 
     <div class="grid">
-      <!-- غيّري الروابط (href="#") إلى روابط تطبيقاتك على Google Play -->
-      <div class="card">
+      <div class="card app" data-status="live">
         <div class="ico">📖</div>
-        <h3><span class="ar">السندباد-نحو الرياضيات المبسطة</span><span class="en">Sindebad – Towards Simplified Mathematics</span></h3>
-        <p><span class="ar">مجموعة من الأختبارات ورحلات التعلم الممتعة في رياضيات المرحلة الأبتدائية.</span><span class="en">A collection of tests and engaging learning journeys in primary school mathematics.</span></p>
-        <a class="more" href="https://play.google.com/store/apps/details?id=ms.maryam.math&pcampaignid=web_share"><span class="ar">Google Play ←</span><span class="en">Google Play →</span></a>
+        <h3><span class="ar">السندباد - نحو الرياضيات المبسطة</span><span class="en">Sindebad – Towards Simplified Mathematics</span></h3>
+        <div class="pills"><span class="pill live"><span class="ar">متاح</span><span class="en">Available</span></span><span class="pill"><span class="ar">تعليم</span><span class="en">Education</span></span></div>
+        <p><span class="ar">مجموعة من الاختبارات ورحلات التعلم الممتعة في رياضيات المرحلة الابتدائية.</span><span class="en">A collection of tests and engaging learning journeys in primary school mathematics.</span></p>
+        <div class="btns"><a class="more" href="https://play.google.com/store/apps/details?id=ms.maryam.math&pcampaignid=web_share" target="_blank" rel="noopener"><span class="ar">Google Play ←</span><span class="en">Google Play →</span></a></div>
       </div>
-
-      <div class="card">
+      <div class="card app" data-status="live">
         <div class="ico">🧰</div>
         <h3><span class="ar">LifeKit</span><span class="en">LifeKit</span></h3>
+        <div class="pills"><span class="pill live"><span class="ar">متاح</span><span class="en">Available</span></span><span class="pill"><span class="ar">أدوات</span><span class="en">Tools</span></span></div>
         <p><span class="ar">مجموعة أدوات يومية مفيدة في تطبيق واحد.</span><span class="en">A set of useful everyday tools in one app.</span></p>
-        <a class="more" href="https://play.google.com/store/apps/details?id=ms.marysma.LifeKit&pcampaignid=web_share"><span class="ar">Google Play ←</span><span class="en">Google Play →</span></a>
+        <div class="btns"><a class="more" href="https://play.google.com/store/apps/details?id=ms.marysma.LifeKit&pcampaignid=web_share" target="_blank" rel="noopener"><span class="ar">Google Play ←</span><span class="en">Google Play →</span></a></div>
       </div>
-
-      <div class="card">
+      <div class="card app" data-status="live">
+        <div class="ico">💻</div>
+        <h3><span class="ar">كريم IT - بوابتك نحو المعرفة</span><span class="en">Kareem IT – Your Gateway to Knowledge</span></h3>
+        <div class="pills"><span class="pill live"><span class="ar">متاح</span><span class="en">Available</span></span><span class="pill"><span class="ar">تقنية</span><span class="en">Technology</span></span></div>
+        <p><span class="ar">مجموعة من المقالات المفيدة في عالم التكنولوجيا.</span><span class="en">A collection of useful articles in the world of technology.</span></p>
+        <div class="btns"><a class="more" href="https://play.google.com/store/apps/details?id=ms.marysma.kareem_aity" target="_blank" rel="noopener"><span class="ar">Google Play ←</span><span class="en">Google Play →</span></a></div>
+      </div>
+      <div class="card app" data-status="soon">
         <div class="ico">🚀</div>
         <h3><span class="ar">FunBox</span><span class="en">FunBox</span></h3>
+        <div class="pills"><span class="pill soon"><span class="ar">قريباً</span><span class="en">Coming soon</span></span><span class="pill"><span class="ar">ألعاب</span><span class="en">Games</span></span></div>
         <p><span class="ar">مجموعة من الألعاب الممتعة والمسلية مليئة بالتحدي والإثارة.</span><span class="en">A collection of fun and entertaining games, full of challenge and excitement.</span></p>
-        <a class="more" href="#"><span class="ar">Google Play ←</span><span class="en">Google Play →</span></a>
+        <div class="btns"><span class="more off"><span class="ar">قريباً على Google Play</span><span class="en">Coming soon to Google Play</span></span></div>
       </div>
-
- <div class="card">
-        <div class="ico">💻</div>
-        <h3><span class="ar">كريم IT- بوابتك نحو المعرفة</span><span class="en">Kareem IT – Your Gateway to Knowledge</span></h3>
-        <p><span class="ar">مجموعة من المقالات المفيدة في عالم التكنولوجيا.</span><span class="en">A collection of useful articles in the world of technology.</span></p>
-        <a class="more" href="https://play.google.com/store/apps/details?id=ms.marysma.kareem_aity"><span class="ar">Google Play ←</span><span class="en">Google Play →</span></a>
-      </div>
-
- <div class="card">
+      <div class="card app" data-status="soon">
         <div class="ico">📖</div>
         <h3><span class="ar">قرآني</span><span class="en">Qurany</span></h3>
-        <p><span class="ar">قريبا.</span><span class="en">Soon</span></p>
-        <a class="more" href="#"><span class="ar">Google Play ←</span><span class="en">Google Play →</span></a>
+        <div class="pills"><span class="pill soon"><span class="ar">قريباً</span><span class="en">Coming soon</span></span><span class="pill"><span class="ar">دين</span><span class="en">Religion</span></span></div>
+        <p><span class="ar">تطبيق للقرآن الكريم.</span><span class="en">A Quran app.</span></p>
+        <div class="btns"><span class="more off"><span class="ar">قريباً على Google Play</span><span class="en">Coming soon to Google Play</span></span></div>
       </div>
-
- <div class="card">
+      <div class="card app" data-status="soon">
         <div class="ico">🎡</div>
         <h3><span class="ar">Fun English</span><span class="en">Fun English</span></h3>
-        <p><span class="ar">قريبا.</span><span class="en">Soon</span></p>
-        <a class="more" href="#"><span class="ar">Google Play ←</span><span class="en">Google Play →</span></a>
+        <div class="pills"><span class="pill soon"><span class="ar">قريباً</span><span class="en">Coming soon</span></span><span class="pill"><span class="ar">تعليم</span><span class="en">Education</span></span></div>
+        <p><span class="ar">تعلّم الإنجليزية بطريقة ممتعة.</span><span class="en">Learn English the fun way.</span></p>
+        <div class="btns"><span class="more off"><span class="ar">قريباً على Google Play</span><span class="en">Coming soon to Google Play</span></span></div>
       </div>
-
-
-
     </div>
   </section>
 
@@ -113,10 +134,12 @@
   <div class="container">
     <div class="flinks">
       <a href="index.html"><span class="ar">الرئيسية</span><span class="en">Home</span></a>
+      <a href="index.html#apps"><span class="ar">التطبيقات</span><span class="en">Apps</span></a>
       <a href="about.html"><span class="ar">من نحن</span><span class="en">About Us</span></a>
       <a href="privacy.html"><span class="ar">سياسة الخصوصية</span><span class="en">Privacy Policy</span></a>
     </div>
     <div>© <span id="year">2026</span> Ms.Marysma. <span class="ar">جميع الحقوق محفوظة.</span><span class="en">All rights reserved.</span></div>
+    <div class="fine"><span class="ar">Google Play وشعاره علامتان تجاريتان لشركة Google LLC. هذا الموقع لا يتبع Google.</span><span class="en">Google Play and its logo are trademarks of Google LLC. This site is not affiliated with Google.</span></div>
   </div>
 </footer>
 
